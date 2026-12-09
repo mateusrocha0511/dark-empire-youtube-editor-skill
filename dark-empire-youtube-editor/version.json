@@ -1,0 +1,7 @@
+{
+  "version": "1.1.0",
+  "updated_at": "2026-12-09T00:15:00-03:00",
+  "notes": "v1.1.0: Motor Anti-Repetição (analisar_roteiro_e_video.py) que analisa roteiro e duração do vídeo para variar chamadas, paleta, ritmo por fase, capítulos e layouts de miniaturas automaticamente.",
+  "update_url": "https://raw.githubusercontent.com/mateusrocha0511/dark-empire-youtube-editor-skill/main/dark-empire-youtube-editor/version.json",
+  "zip_url": "https://github.com/mateusrocha0511/dark-empire-youtube-editor-skill/archive/refs/heads/main.zip"
+}
